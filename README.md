@@ -1,10 +1,10 @@
-Veera Sasidhar Reddy Karri
+# Veera Sasidhar Reddy Karri
 
 Senior cloud and data systems architect with 14+ years of experience building enterprise-grade SaaS, data platforms, distributed processing workflows, secure cloud systems, and analytics infrastructure.
 
 My current focus is on AI systems engineering, LLM-enabled workflows, data infrastructure, evaluation, and reliable production systems that support applied AI and empirical experimentation.
 
-Areas of Interest
+## Areas of Interest
 
 - AI systems engineering
 - LLM applications and evaluation
@@ -15,11 +15,11 @@ Areas of Interest
 - Data validation and automation
 - Observability and reliability
 
-Technical Background
+## Technical Background
 
 I have worked across Python, .NET, Angular, Vue, TypeScript, MySQL, Snowflake, Azure App Services, Azure Functions, Azure Container Apps, Azure Blob Storage, Azure Service Bus, Azure Key Vault, Redis, Application Insights, Power BI Embedded, CI/CD, authentication, and enterprise security.
 
-Current Portfolio Direction
+## Current Portfolio Direction
 
 I am building a public portfolio around:
 
@@ -28,6 +28,6 @@ I am building a public portfolio around:
 3. LLM-assisted engineering and validation workflows
 4. AI evaluation and reliable application infrastructure
 
-Contact
+## Contact
 
 LinkedIn: https://www.linkedin.com/in/veera-sasidhar-reddy-karri-aa5ab6119
